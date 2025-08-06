@@ -1,0 +1,164 @@
+.video-card
+{
+    position: relative;
+    width: 29.6rem;
+    height: 28.05rem;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 1px rgb(48 48 48 / 54%);
+}
+
+.video-card:hover
+{
+    box-shadow: 0 0 25px 6px var(--offline-grey-color);
+    transition: .5s ease-in-out;
+    cursor: pointer;
+}
+
+.video-card:not(:hover)
+{
+    transition: .5s ease-in-out;
+}
+
+.video-card-thumbnail-img
+{
+    width: 100%;
+    height: 16.6rem;
+    object-fit: cover;
+}
+
+.video-card-title
+{
+    padding: 0 1rem;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.videocard-options-btn
+{
+    position: absolute;
+    top: 0;
+    right: 0;
+    border: none;
+    border-radius: 50%;
+    margin: 0.8rem 1.1rem 0 0;
+}
+
+.videocard-options-container
+{
+    position: absolute;
+    top: 5.2rem;
+    right: 1.1rem;
+    width: 23.6rem;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border: 1px solid var(--offline-grey-color);
+}
+
+.videocard-options
+{
+    width: 100%;
+    height: 5rem;
+    padding: 1rem;
+    gap: 1rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: white;
+}
+
+.videocard-options:hover
+{
+    background-color: var(--grey);
+}
+
+.video-player-container {
+  width: 100%;
+  max-width: 900px; /* or whatever max width you want */
+  margin: 0 auto;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-player {
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  object-fit: contain; /* or 'cover' if you want to crop */
+  background: #000;
+  border-radius: 8px;
+}
+
+.recommended-videos {
+  margin-top: 30px;
+}
+.recommended-videos-list {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.recommended-video-card {
+  width: 180px;
+  cursor: pointer;
+  color: white;
+}
+.recommended-video-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.video-recommendation-container {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+.recommendation-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.recommendation-item img {
+  width: 150px;
+  height: 90px;
+  object-fit: cover;
+  margin-right: 12px;
+  border-radius: 8px;
+}
+
+.recommendation-item-details {
+  flex: 1;
+}
+
+.recommendation-item-details h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.recommendation-item-details p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.video-page-container {
+  display: flex;
+}
+
+.video-content-container {
+  flex: 1;
+}
+
+.video-recommendation-container {
+  flex: 1;
+}
